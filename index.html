@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UXC Consulting | Marketing Digital & Media Buying</title>
+<meta name="description" content="UXC Consulting ajuda empresas a crescer com marketing digital, media buying e digitalização empresarial.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter, sans-serif;background:#f4f7fb;color:#1e293b}
+
+.container{max-width:1200px;margin:auto;padding:0 24px}
+
+header{
+background:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+display:flex;
+align-items:center;
+font-weight:800;
+font-size:20px;
+color:#1e40af;
+}
+
+.logo-box{
+width:42px;
+height:42px;
+background:#2563eb;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:700;
+margin-right:10px;
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:#334155;
+font-weight:500;
+}
+
+.cta{
+background:#2563eb;
+padding:10px 18px;
+border-radius:8px;
+color:white;
+margin-left:30px;
+}
+
+.hero{
+padding:90px 0;
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:60px;
+}
+
+.hero h1{
+font-size:48px;
+line-height:1.15;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+color:#64748b;
+margin-bottom:30px;
+}
+
+.buttons a{
+display:inline-block;
+padding:14px 24px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+margin-right:10px;
+}
+
+.primary{
+background:#2563eb;
+color:white;
+}
+
+.secondary{
+border:1px solid #94a3b8;
+color:#334155;
+}
+
+.hero img{
+width:100%;
+}
+
+.section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:34px;
+margin-bottom:10px;
+}
+
+.section-title p{
+color:#64748b;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:24px;
+}
+
+.service-card{
+background:white;
+padding:18px 18px 24px;
+border-radius:18px;
+box-shadow:0 14px 34px rgba(15,23,42,0.06);
+text-align:left;
+border:1px solid #e7edf5;
+transition:transform .2s ease, box-shadow .2s ease;
+}
+
+.service-card:hover{
+transform:translateY(-4px);
+box-shadow:0 18px 40px rgba(15,23,42,0.10);
+}
+
+.service-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:14px;
+margin-bottom:18px;
+}
+
+.service-kicker{
+display:inline-block;
+font-size:12px;
+font-weight:700;
+letter-spacing:.08em;
+text-transform:uppercase;
+color:#2563eb;
+background:#e8efff;
+padding:6px 10px;
+border-radius:999px;
+margin-bottom:12px;
+}
+
+.service-card h3{
+font-size:28px;
+line-height:1.15;
+margin:0 0 10px;
+color:#0f172a;
+}
+
+.service-desc{
+color:#64748b;
+font-size:16px;
+line-height:1.65;
+margin-bottom:16px;
+}
+
+.service-list{
+list-style:none;
+margin:0 0 18px;
+padding:0;
+}
+
+.service-list li{
+color:#334155;
+font-size:15px;
+margin-bottom:8px;
+padding-left:18px;
+position:relative;
+}
+
+.service-list li::before{
+content:"•";
+position:absolute;
+left:0;
+color:#2563eb;
+font-weight:700;
+}
+
+.price{
+margin-top:10px;
+font-size:24px;
+font-weight:700;
+}
+
+.service-btn{
+margin-top:15px;
+display:inline-block;
+background:#2563eb;
+color:white;
+padding:10px 16px;
+border-radius:8px;
+text-decoration:none;
+font-size:14px;
+}
+
+.feature{
+background:#eef2f7;
+border-radius:16px;
+padding:40px;
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:40px;
+}
+
+.feature ul{
+list-style:none;
+}
+
+.feature li{
+margin-bottom:14px;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:40px 20px;
+margin-top:80px;
+}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+.services{grid-template-columns:1fr 1fr}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+
+<div class="logo" style="gap:14px;align-items:center">
+<div class="logo-box" style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);box-shadow:0 10px 25px rgba(37,99,235,0.22);font-size:0;position:relative;flex-shrink:0;display:flex;align-items:center;justify-content:center;margin-right:0;">
+<svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="UXC logo">
+  <text x="15" y="31" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">U</text>
+  <text x="31" y="31" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">X</text>
+  <path d="M18 41 C24 49, 40 49, 46 41" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="46.5" y="44" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">C</text>
+</svg>
+</div>
+<div style="display:flex;flex-direction:column;line-height:1;gap:4px">
+  <span style="font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#2563eb">UXC</span>
+  <span style="font-size:26px;font-weight:800;letter-spacing:-0.04em;color:#1e40af">Consulting</span>
+</div>
+</div>
+
+<nav>
+<a href="#about">Sobre Nós</a>
+<a href="#services">Serviços</a>
+<a href="#pricing">Pricing</a>
+<a href="#blog">Blog</a>
+<a class="cta" href="#contact">Solicitar Proposta</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero container">
+
+<div>
+<span class="service-kicker" style="margin-bottom:14px;display:inline-block">Marketing Digital • Media Buying • Consultoria</span>
+
+<h1>Estratégias Digitais para Crescer, Vender e Escalar Empresas</h1>
+
+<p class="service-desc" style="font-size:18px;max-width:520px;margin-bottom:26px">
+Ajudamos empresas a estruturar a sua presença digital, gerir campanhas publicitárias e criar estratégias de crescimento que transformam investimento em resultados reais.
+</p>
+
+<div class="buttons">
+<a class="primary" href="#contact">Solicitar Consultoria</a>
+<a class="secondary" href="#pricing">Ver Planos</a>
+</div>
+
+<ul class="service-list" style="margin-top:26px">
+<li>Estratégia digital orientada a resultados</li>
+<li>Gestão profissional de campanhas publicitárias</li>
+<li>Otimização contínua e crescimento escalável</li>
+</ul>
+
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop" alt="digital marketing strategy" style="border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,0.08)">
+</div>
+
+</section>
+
+<section class="section container" id="services">
+
+<div class="section-title">
+<h2>Os Nossos Serviços</h2>
+<p>Consultoria especializada e soluções personalizadas para gerar resultados no digital. Cada área de serviço foi desenhada para responder a diferentes fases de crescimento da sua empresa.</p>
+</div>
+
+<div class="services">
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" alt="Digitalização de empresas">
+<span class="service-kicker">Transformação digital</span>
+<h3>Digitalização de Empresas</h3>
+<p class="service-desc">Ajudamos empresas a modernizar processos, organizar ferramentas e estruturar uma presença digital mais eficiente, profissional e preparada para crescer.</p>
+<ul class="service-list">
+<li>Mapeamento e melhoria de processos</li>
+<li>Implementação de ferramentas digitais</li>
+<li>Estruturação da presença online</li>
+</ul>
+<div class="price">Desde 1200€</div>
+<p>Projeto estratégico</p>
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=900&auto=format&fit=crop" alt="Gestão de publicidade online">
+<span class="service-kicker">Performance & Ads</span>
+<h3>Gestão de Publicidade Online</h3>
+<p class="service-desc">Criamos, gerimos e otimizamos campanhas em plataformas publicitárias para gerar leads, aumentar vendas e escalar resultados com controlo.</p>
+<ul class="service-list">
+<li>Estratégia e estrutura de campanhas</li>
+<li>Gestão contínua e otimização</li>
+<li>Reporting e análise de performance</li>
+</ul>
+<div class="price">Desde 500€</div>
+<p>+5% do ad spend</p>
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=900&auto=format&fit=crop" alt="Consultorias estratégicas">
+<span class="service-kicker">Estratégia</span>
+<h3>Consultorias Estratégicas</h3>
+<p class="service-desc">Definimos prioridades, canais e ações concretas para empresas que precisam de clareza estratégica antes de investir mais no digital.</p>
+<ul class="service-list">
+<li>Análise do posicionamento digital</li>
+<li>Plano de crescimento e comunicação</li>
+<li>Acompanhamento estratégico</li>
+</ul>
+<div class="price">Sob consulta</div>
+<p>Serviço personalizado</p>
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=900&auto=format&fit=crop" alt="Promoção e venda de cursos online">
+<span class="service-kicker">Infoprodutos</span>
+<h3>Promoção e Venda de Cursos Online</h3>
+<p class="service-desc">Apoiamos marcas e especialistas na promoção de formações online através de campanhas, funis e estratégias de aquisição mais eficazes.</p>
+<ul class="service-list">
+<li>Estratégia de lançamento e captação</li>
+<li>Promoção de cursos e serviços digitais</li>
+<li>Otimização de campanhas de venda</li>
+</ul>
+<div class="price">Desde 1500€</div>
+<p>+5% do ad spend</p>
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="section container" id="pricing">
+
+<div class="section-title">
+<h2>Planos de Gestão de Publicidade</h2>
+<p>Estruturámos três planos de gestão de campanhas pensados para diferentes fases de crescimento. Todos incluem estratégia, otimização contínua e acompanhamento profissional.</p>
+</div>
+
+<div class="services" style="grid-template-columns:repeat(3,1fr);margin-top:40px">
+
+<div class="service-card" style="position:relative">
+<span class="service-kicker">Plano inicial</span>
+<h3>Starter</h3>
+<p class="service-desc">Ideal para empresas que querem começar a investir em publicidade digital com uma estrutura profissional.</p>
+
+<div class="price">Desde 500€</div>
+<p>+5% do ad spend</p>
+
+<ul class="service-list">
+<li>Auditoria inicial</li>
+<li>Estratégia publicitária</li>
+<li>Gestão em 1 plataforma</li>
+<li>Relatório mensal</li>
+</ul>
+
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+<div class="service-card" style="position:relative;border:2px solid #2563eb">
+<span class="service-kicker" style="background:#2563eb;color:white">Mais escolhido</span>
+<h3>Growth</h3>
+<p class="service-desc">Para empresas que já investem em marketing digital e querem melhorar performance e escalar resultados.</p>
+
+<div class="price">Desde 900€</div>
+<p>+5% do ad spend</p>
+
+<ul class="service-list">
+<li>Tudo do plano Starter</li>
+<li>Até 2 plataformas</li>
+<li>Otimização contínua</li>
+<li>Reunião estratégica mensal</li>
+</ul>
+
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+<div class="service-card" style="position:relative">
+<span class="service-kicker">Escala</span>
+<h3>Scale</h3>
+<p class="service-desc">Para empresas com investimento publicitário maior que procuram crescimento agressivo e otimização avançada.</p>
+
+<div class="price">Desde 1500€</div>
+<p>+5% do ad spend</p>
+
+<ul class="service-list">
+<li>Multi-plataforma</li>
+<li>Estratégia de crescimento</li>
+<li>Testes contínuos</li>
+<li>Suporte prioritário</li>
+</ul>
+
+<a class="service-btn">Solicitar Proposta</a>
+</div>
+
+</div>
+
+<div style="margin-top:40px;background:#eef2f7;padding:28px;border-radius:16px;text-align:center;font-size:15px;color:#475569">
+Os valores apresentados são indicativos e podem variar consoante o investimento publicitário, complexidade do projeto e objetivos da empresa.
+</div>
+
+</section>
+
+<section class="section container" id="method">
+
+<div class="section-title">
+<h2>Como Trabalhamos</h2>
+<p>O nosso método combina estratégia, execução e otimização contínua para transformar investimento digital em crescimento real.</p>
+</div>
+
+<div class="services" style="grid-template-columns:repeat(4,1fr)">
+
+<div class="service-card">
+<span class="service-kicker">Passo 01</span>
+<h3>Diagnóstico</h3>
+<p class="service-desc">Analisamos o negócio, a presença digital atual, os canais de aquisição e os principais objetivos comerciais.</p>
+<ul class="service-list">
+<li>Levantamento da situação atual</li>
+<li>Identificação de oportunidades</li>
+<li>Definição de prioridades</li>
+</ul>
+</div>
+
+<div class="service-card">
+<span class="service-kicker">Passo 02</span>
+<h3>Estratégia</h3>
+<p class="service-desc">Desenhamos a estratégia mais adequada ao estágio da empresa, ao orçamento disponível e ao potencial de escala.</p>
+<ul class="service-list">
+<li>Planeamento de campanhas</li>
+<li>Estrutura comercial e criativa</li>
+<li>Posicionamento e oferta</li>
+</ul>
+</div>
+
+<div class="service-card">
+<span class="service-kicker">Passo 03</span>
+<h3>Implementação</h3>
+<p class="service-desc">Colocamos a estratégia em prática com uma execução organizada, acompanhada e adaptada às necessidades do projeto.</p>
+<ul class="service-list">
+<li>Lançamento de campanhas</li>
+<li>Configuração de ativos digitais</li>
+<li>Monitorização inicial</li>
+</ul>
+</div>
+
+<div class="service-card">
+<span class="service-kicker">Passo 04</span>
+<h3>Otimização</h3>
+<p class="service-desc">Medimos resultados, ajustamos o que for necessário e melhoramos continuamente a performance para crescer com consistência.</p>
+<ul class="service-list">
+<li>Análise de métricas</li>
+<li>Otimização contínua</li>
+<li>Escala de resultados</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section class="section container" id="results">
+
+<div class="section-title">
+<h2>Soluções Digitais que Geram Resultados</h2>
+<p>Trabalhamos com empresas que querem transformar investimento em marketing digital em crescimento real, previsível e sustentável.</p>
+</div>
+
+<div class="services" style="grid-template-columns:repeat(2,1fr);gap:30px;max-width:900px;margin:auto">
+
+<div class="service-card">
+<span class="service-kicker">Crescimento</span>
+<h3>Estratégias Adaptadas a Cada Negócio</h3>
+<p class="service-desc">Cada empresa tem objetivos, mercado e desafios diferentes. Desenvolvemos estratégias personalizadas alinhadas com o estágio de crescimento do negócio.</p>
+<ul class="service-list">
+<li>Análise de mercado e concorrência</li>
+<li>Estratégia adaptada ao modelo de negócio</li>
+<li>Planeamento orientado a resultados</li>
+</ul>
+</div>
+
+<div class="service-card">
+<span class="service-kicker">Performance</span>
+<h3>Foco em Resultados Reais</h3>
+<p class="service-desc">O nosso trabalho é orientado a métricas claras e crescimento sustentável, não apenas a campanhas ou presença digital.</p>
+<ul class="service-list">
+<li>Aumento de leads e vendas</li>
+<li>Otimização de investimento publicitário</li>
+<li>Melhoria contínua de performance</li>
+</ul>
+</div>
+
+<div class="service-card">
+<span class="service-kicker">Tecnologia</span>
+<h3>Soluções Digitais Modernas</h3>
+<p class="service-desc">Utilizamos ferramentas e metodologias modernas para garantir eficiência, escalabilidade e melhores resultados.</p>
+<ul class="service-list">
+<li>Ferramentas digitais avançadas</li>
+<li>Automação e otimização</li>
+<li>Estrutura digital escalável</li>
+</ul>
+</div>
+
+<div class="service-card">
+<span class="service-kicker">Experiência</span>
+<h3>Equipa Especializada</h3>
+<p class="service-desc">A experiência acumulada em diferentes projetos e setores permite-nos identificar oportunidades e acelerar resultados.</p>
+<ul class="service-list">
+<li>Experiência em marketing digital</li>
+<li>Gestão profissional de campanhas</li>
+<li>Acompanhamento estratégico</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section class="section container" id="contact">
+
+<div class="section-title">
+<h2>Contacte-nos</h2>
+</div>
+
+<form action="https://formspree.io/f/YOURID" method="POST" style="max-width:600px;margin:auto">
+
+<input type="text" name="name" placeholder="Nome" required style="width:100%;padding:14px;margin-bottom:10px">
+
+<input type="email" name="email" placeholder="Email" required style="width:100%;padding:14px;margin-bottom:10px">
+
+<textarea name="message" placeholder="Mensagem" required style="width:100%;padding:14px;margin-bottom:10px"></textarea>
+
+<button style="background:#2563eb;color:white;padding:14px 24px;border:none;border-radius:8px">Enviar</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>UXC Consulting, Unipessoal Lda</p>
+<p>NIF: 519012577</p>
+<p>Viana do Castelo, Portugal</p>
+<p>Email: info@uxc-consulting.com</p>
+<p>www.uxc-consulting.com</p>
+
+</footer>
+
+</body>
+</html>
